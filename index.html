@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bootstrap Calculator</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- added css styles -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -16,10 +18,12 @@
             <div class="col-12 col-sm-8 col-md-6 col-lg-4">
                 <div class="card shadow">
                     <div class="card-body">
+
+                        <!-- input display placeholder -->
                         <input type="text" id="display" class="form-control mb-3" disabled placeholder="0">
                         <div class="row g-2">
 
-                            # first row of the Calculator
+                            <!-- first row of the Calculator -->
                             <div class="col-3"><button class="btn btn-danger calc-btn"
                                     onclick="clearDisplay()">AC</button></div>
                             <div class="col-3"><button class="btn btn-secondary calc-btn"
@@ -29,7 +33,7 @@
                             <div class="col-3"><button class="btn btn-secondary calc-btn"
                                     onclick="backspace()">←</button></div>
 
-                            # second row of the calculator
+                            <!-- second row of the calculator -->
                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
                                     onclick="appendToDisplay('7')">7</button></div>
                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
@@ -39,7 +43,7 @@
                             <div class="col-3"><button class="btn btn-secondary calc-btn"
                                     onclick="appendToDisplay('-')">-</button></div>
 
-                            # third row of the calculator
+                            <!-- third row of the calculator -->
                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
                                     onclick="appendToDisplay('4')">4</button></div>
                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
@@ -49,7 +53,7 @@
                             <div class="col-3"><button class="btn btn-secondary calc-btn"
                                     onclick="appendToDisplay('+')">+</button></div>
 
-                            #final rows of the calculator
+                            <!-- final rows of the calculator -->
                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
                                     onclick="appendToDisplay('1')">1</button></div>
                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
@@ -62,11 +66,13 @@
                                             onclick="appendToDisplay('0')">0</button></div>
                                     <div class="col-4"><button class="btn btn-outline-dark calc-btn"
                                             onclick="appendToDisplay('.')">.</button></div>
-                                    <div class="col-3" style="margin-top: -68px;">
-                                        <button class="btn btn-primary h-100 w-100" style="min-height: 128px;"
-                                            onclick="calculate()">=</button>
-                                    </div>
                                 </div>
+                            </div>
+
+                            <!-- calculation function -->
+                            <div class="col-3" style="margin-top: -60px;">
+                                <button class="btn btn-primary h-100 w-100" style="min-height: 128px;"
+                                    onclick="calculate()">=</button>
                             </div>
                         </div>
                     </div>
@@ -75,6 +81,7 @@
         </div>
     </div>
 
+    <!-- linked JavaScript -->
     <script src="script.js"></script>
 </body>
 
