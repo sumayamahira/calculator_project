@@ -16,3 +16,16 @@ function backspace() {
     display.value = display.value.slice(0, -1);
 }
 
+// Calculate the result
+function calculate() {
+    try {
+        // eval() takes the string (e.g., "2+2") and computes it
+        display.value = eval(display.value);
+    } catch (error) {
+        display.value = "Error";
+        // Reset error after 1.5 seconds
+        setTimeout(() => clearDisplay(), 1500);
+    }
+}
+
+
