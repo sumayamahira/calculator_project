@@ -18,6 +18,8 @@
                     <div class="card-body">
                         <input type="text" id="display" class="form-control mb-3" disabled placeholder="0">
                           <div class="row g-2">
+
+                            # first row of the Calculator
                             <div class="col-3"><button class="btn btn-danger calc-btn"
                                     onclick="clearDisplay()">AC</button></div>
                             <div class="col-3"><button class="btn btn-secondary calc-btn"
@@ -26,6 +28,26 @@
                                     onclick="appendToDisplay('*')">×</button></div>
                             <div class="col-3"><button class="btn btn-secondary calc-btn"
                                     onclick="backspace()">←</button></div>
+
+                            # second row of the calculator
+                             <div class="col-3"><button class="btn btn-outline-dark calc-btn"
+                                    onclick="appendToDisplay('7')">7</button></div>
+                            <div class="col-3"><button class="btn btn-outline-dark calc-btn"
+                                    onclick="appendToDisplay('8')">8</button></div>
+                            <div class="col-3"><button class="btn btn-outline-dark calc-btn"
+                                    onclick="appendToDisplay('9')">9</button></div>
+                            <div class="col-3"><button class="btn btn-secondary calc-btn"
+                                    onclick="appendToDisplay('-')">-</button></div>
+
+                            # third row of the calculator
+                            <div class="col-3"><button class="btn btn-outline-dark calc-btn"
+                                    onclick="appendToDisplay('4')">4</button></div>
+                            <div class="col-3"><button class="btn btn-outline-dark calc-btn"
+                                    onclick="appendToDisplay('5')">5</button></div>
+                            <div class="col-3"><button class="btn btn-outline-dark calc-btn"
+                                    onclick="appendToDisplay('6')">6</button></div>
+                            <div class="col-3"><button class="btn btn-secondary calc-btn"
+                                    onclick="appendToDisplay('+')">+</button></div>
 
                     </div>
                     </div>
