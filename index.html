@@ -17,9 +17,17 @@
                 <div class="card shadow">
                     <div class="card-body">
                         <input type="text" id="display" class="form-control mb-3" disabled placeholder="0">
+                          <div class="row g-2">
+                            <div class="col-3"><button class="btn btn-danger calc-btn"
+                                    onclick="clearDisplay()">AC</button></div>
+                            <div class="col-3"><button class="btn btn-secondary calc-btn"
+                                    onclick="appendToDisplay('/')">/</button></div>
+                            <div class="col-3"><button class="btn btn-secondary calc-btn"
+                                    onclick="appendToDisplay('*')">×</button></div>
+                            <div class="col-3"><button class="btn btn-secondary calc-btn"
+                                    onclick="backspace()">←</button></div>
 
-
-                        
+                    </div>
                     </div>
                 </div>
             </div>
